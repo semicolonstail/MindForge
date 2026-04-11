@@ -1,0 +1,64 @@
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+
+# Local agent/editor state
+.claude/
+.obsidian/
+
+# Personal vault content: keep only template skeletons via .gitkeep
+00_Source Materials/**
+!00_Source Materials/
+!00_Source Materials/**/
+!00_Source Materials/**/.gitkeep
+
+01_Daily/**
+!01_Daily/
+!01_Daily/.gitkeep
+
+02_Journal/**
+!02_Journal/
+!02_Journal/.gitkeep
+
+03_Main/Knowledge/**
+!03_Main/Knowledge/
+!03_Main/Knowledge/.gitkeep
+03_Main/Essays/**
+!03_Main/Essays/
+!03_Main/Essays/.gitkeep
+03_Main/Questions/**
+!03_Main/Questions/
+!03_Main/Questions/.gitkeep
+03_Main/周回顾/**
+!03_Main/周回顾/
+!03_Main/周回顾/.gitkeep
+
+06_Tags/**
+!06_Tags/
+!06_Tags/**/
+!06_Tags/**/.gitkeep
+
+# Runtime state, raw imports, and logs
+scripts/.feishu_last_time
+scripts/.telegram_last_update_id
+scripts/data/**
+!scripts/data/
+!scripts/data/**/
+!scripts/data/**/.gitkeep
+scripts/logs/**
+!scripts/logs/
+!scripts/logs/.gitkeep
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/

@@ -1,0 +1,25 @@
+name: Feature request
+description: Suggest an improvement to the MindForge template or scripts.
+title: "[Feature]: "
+labels:
+  - enhancement
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+    validations:
+      required: true
+  - type: textarea
+    id: privacy
+    attributes:
+      label: Privacy considerations
+      description: Note whether this feature touches credentials, logs, raw exports, or personal notes.
+    validations:
+      required: false
